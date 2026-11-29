@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>The sound</title>
-<meta name="keywords" content="Quiet: Slow Move; quiet part; audio input; Auto level (Sound2Light); silence (Sound2Light); noise (microphone); Input (Sound2Light); loopback; what's playing; microphone; line input; Start (Sound2Light); Stop (Sound2Light); Refresh (Sound2Light); Master Volume; Input Level; Level; Raw; EQ; equalizer; EQ preset; BPM; Manual BPM; Tap; Auto BPM">
+<meta name="keywords" content="sound opened at the start; Sound2Light ready; not connected (Sound2Light); Quiet: Slow Move; quiet part; audio input; Auto level (Sound2Light); silence (Sound2Light); noise (microphone); Input (Sound2Light); loopback; what's playing; microphone; line input; Start (Sound2Light); Stop (Sound2Light); Refresh (Sound2Light); Master Volume; Input Level; Level; Raw; EQ; equalizer; EQ preset; BPM; Manual BPM; Tap; Auto BPM">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -24,6 +24,20 @@
 <p><span class="ui">Refresh</span> reads the list again (after plugging in a sound card); the status line says how many inputs and
 loopback devices were found. Press <span class="ui">Start</span> to listen, <span class="ui">Stop</span> to stop. <span class="ui">Rec ON</span> in the bar at the top
 does the same from any tab: green = listening.</p>
+
+<h3 id="autostart">The sound opened at the start</h3>
+<p>The program keeps the input that listened last time. Each time it starts, about 3 seconds later, it chooses that input
+by itself, opens the sound and stops it at once: <span class="ui">Rec OFF</span>, and the status line at the top says
+<span class="ui">Sound2Light ready (Rec OFF): </span><i>the input's name</i>. Press <span class="ui">Rec</span> when you want the
+lights on the music - there is no need to open this tab first. Opening the sound while the program is fresh avoids the
+error <i>"Not enough memory"</i> that Windows sometimes gave when the sound was opened for the first time only later.</p>
+<ul>
+<li>That input not plugged in at the start: the status line says <span class="ui">Sound2Light: not connected: </span><i>its name</i>,
+  and the Input list shows it as <i>not connected</i>. <span class="ui">Rec</span> then starts on it only once it is plugged in;
+  to use another input, choose it in the list.</li>
+<li>No input used yet (the first start): nothing happens - choose the input here and press <span class="ui">Start</span> once.</li>
+<li>Another input chosen and started: that one is kept for the next start.</li>
+</ul>
 
 <h2>The levels</h2>
 <ul>
@@ -80,7 +94,7 @@ removes the chosen preset, <span class="ui">Reset</span> puts all the sliders ba
 (or on every kick, with the Beat Trigger).</p>
 
 </div>
-<!--FOOT--><div class="foot">&lt; <a href="../s2l/index.html" title="Previous">Sound2Light</a> &nbsp;|&nbsp; Up: <a href="../s2l/index.html">Sound2Light</a> &nbsp;|&nbsp; <a href="../s2l/lists.html" title="Next">BPM lists</a> &gt;<br>LumiDMX Remake Help - last update 24 Nov 2026</div><!--/FOOT-->
+<!--FOOT--><div class="foot">&lt; <a href="../s2l/index.html" title="Previous">Sound2Light</a> &nbsp;|&nbsp; Up: <a href="../s2l/index.html">Sound2Light</a> &nbsp;|&nbsp; <a href="../s2l/lists.html" title="Next">BPM lists</a> &gt;<br>LumiDMX Remake Help - last update 29 Nov 2026</div><!--/FOOT-->
 <script data-goatcounter="https://lumidmx-remake.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

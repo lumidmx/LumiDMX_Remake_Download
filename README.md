@@ -2,7 +2,7 @@
 
 Website: https://lumidmx.github.io/LumiDMX_Remake_Download/
 
-Current version: **v12_4_2**
+Current version: **v12_4_2** (updated 29 Nov 2026)
 
 | Program | Download |
 |---|---|
