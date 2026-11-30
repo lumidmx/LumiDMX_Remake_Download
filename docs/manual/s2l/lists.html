@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>BPM lists</title>
-<meta name="keywords" content="BPM list; Bpm list; Add to Bpm list; Move List; Dimmer Games; Color Games; Gobo Games; Stea Magica; Next Step; Pause (Sound2Light); Fade (Sound2Light); Min (Sound2Light); BPM List folder; Bpm Lists (Library); BPM lists (Library panel); New list; Rename list; delete list; order of a list">
+<meta name="keywords" content="BPM list; Bpm list; Add to Bpm list; Move List; Dimmer Games; Color Games; Gobo Games; Stea Magica; Next Step; Pause (Sound2Light); Fade (Sound2Light); Min (Sound2Light); BPM List folder; Bpm Lists (Library); BPM lists (Library panel); New list; Rename list; delete list; order of a list; template (BPM lists)">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -43,6 +43,17 @@ list also gets its own square on the graph, already linked to it, and its own co
 the Library is as before.)</p>
 <div class="pic"><img src="../img/s2l_libpanel.png" alt="The Library with the BPM lists on its right"></div>
 <p class="cap">The Library opened from the Sound2Light tab: the chases on the left, the lists on the right.</p>
+<p><b>The template.</b> Four lists are always at the top of the panel, in this order: <b>Move List</b>, <b>Dimmer Games</b>,
+<b>Color Games</b>, <b>Gobo Games</b>. One the project has not got yet is grey, with <i>(empty - drag here)</i>: drag a
+chase onto it and the list is made, with its column and its square on the graph - the square already over its kind of
+sound: Move List over the bars 45 - 114 (the bass), Gobo Games over 181 - 461, Color Games over 734 - 1.86k (the
+voice), Dimmer Games over 2.97k - 7.53k (the highs). Move it afterwards as any square. A list of the template you
+delete comes back grey. Your other lists come under them; <span class="ui">+ New list...</span> makes a list at once,
+as before.</p>
+<div class="pic"><img src="../img/s2l_template.png" alt="The template: four grey lists"></div>
+<p class="cap">A project with no lists: the four lists of the template, grey, ready for the chases.</p>
+<div class="pic"><img src="../img/s2l_template_graph.png" alt="The squares of the template lists on the graph"></div>
+<p class="cap">The four lists made from the template: Move List on the bass, Gobo Games, Color Games on the voice, Dimmer Games on the highs.</p>
 <ul>
 <li><b>Into a list</b> - drag chases from the left onto a list (its name or one of its chases). Several at once: select
   them with Ctrl + click and drag them together. The row the chase would go onto is shown selected while you drag.
@@ -64,7 +75,7 @@ the Library is as before.)</p>
   copies (<i>new name - chase</i>) follow. Two lists cannot have the same name (capitals do not count), and a
   name cannot have any of <i>' * / : &lt; &gt; ? \ | " &amp;</i>.</li>
 <li><b>Delete a list</b> - right-click its name &gt; <span class="ui">Delete list ...</span>, or select it and press
-  <span class="ui">Remove selected</span>. You are asked first; it cannot be undone. Its band stays, linked to no list.</li>
+  <span class="ui">Remove selected</span>. You are asked first; it cannot be undone. Its squares on the graph go with it - the Beat band too when it was linked to that list (tick <span class="ui">Beat Trigger</span> again for a new one).</li>
 </ul>
 <p>Every change shows at once on the Sound2Light tab (the columns, the squares) and in the Library.</p>
 <p>With <span class="ui">Hide list name in Bpm list entries</span> ticked (Setup &amp; Patch, <a href="../patch/option.html">the
@@ -106,7 +117,7 @@ lists row sideways together.</p>
 </ul>
 <div class="pic"><img src="../img/s2l_min.png" alt="The Min of the lists"></div>
 <p class="cap">Min next to Fade: Dimmer Games steps at most once every 0.5 s, the others at every touch.</p>
-<p>To delete a whole list, right-click its name at the top of its column &gt; <span class="ui">Delete list ...</span> (it cannot be undone).
+<p>To delete a whole list, right-click its name at the top of its column &gt; <span class="ui">Delete list ...</span> (it cannot be undone). Its squares on the graph are deleted with it, the Beat band too when it was linked to that list (<span class="ui">Beat Trigger</span> is unticked; tick it again for a new Beat band).
 To rename it or change its order, use <a href="#panel">the lists next to the Library</a>.</p>
 
 <div class="note"><p><b>Move List</b> is the one list that can go backwards: when Step Direction goes back (the bar
