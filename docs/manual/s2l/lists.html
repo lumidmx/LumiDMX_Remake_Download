@@ -5,11 +5,11 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>BPM lists</title>
-<meta name="keywords" content="BPM list; Bpm list; Add to Bpm list; Move List; Dimmer Games; Color Games; Gobo Games; Stea Magica; Next Step; Pause (Sound2Light); Fade (Sound2Light); Min (Sound2Light); BPM List folder; Bpm Lists (Library); BPM lists (Library panel); New list; Rename list; delete list; order of a list; template (BPM lists)">
+<meta name="keywords" content="BPM list; Bpm list; Add to Bpm list; Move List; Dimmer Games; Color Games; Gobo Games; Stea Magica; Next Step; Pause (Sound2Light); Fade (Sound2Light); Min (Sound2Light); Normal (Sound2Light); Kick (Sound2Light); hit (Kick); BPM List folder; Bpm Lists (Library); BPM lists (Library panel); New list; Rename list; delete list; order of a list; template (BPM lists)">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<!--NAV--><div class="nav"><div class="pn"><a href="../s2l/audio.html" title="Previous: The sound">&lt; Previous</a> <a href="../s2l/bands.html" title="Next: Squares and bands">Next &gt;</a></div><div class="crumbs"><a href="../../index.html">LumiDMX Remake website</a> | <a href="../contents.html">Contents</a> | <a href="../welcome.html">LumiDMX Remake Help</a> &gt; <a href="../s2l/index.html">Sound2Light</a> &gt; <b>BPM lists</b></div></div><!--/NAV-->
+<!--NAV--><div class="nav"><div class="pn"><a href="../s2l/audio.html" title="Previous: The sound">&lt; Previous</a> <a href="../s2l/bands.html" title="Next: Squares">Next &gt;</a></div><div class="crumbs"><a href="../../index.html">LumiDMX Remake website</a> | <a href="../contents.html">Contents</a> | <a href="../welcome.html">LumiDMX Remake Help</a> &gt; <a href="../s2l/index.html">Sound2Light</a> &gt; <b>BPM lists</b></div></div><!--/NAV-->
 <div class="page">
 <h1>BPM lists</h1>
 <p class="for">For: <span class="badge full">Full</span><span class="badge player">Player</span></p>
@@ -71,11 +71,11 @@ as before.</p>
   right-click it &gt; <span class="ui">Remove from ...</span>. The copy stays in the Library's <b>BPM List</b>
   folder.</li>
 <li><b>Rename a list</b> - double-click its name, or select it and press F2, or right-click it &gt;
-  <span class="ui">Rename list...</span>. Its square, its band (when it has the list's name), Fade, Min and the
+  <span class="ui">Rename list...</span>. Its square, the Beat (when it steps that list), Fade, Min, Normal / Kick and the
   copies (<i>new name - chase</i>) follow. Two lists cannot have the same name (capitals do not count), and a
   name cannot have any of <i>' * / : &lt; &gt; ? \ | " &amp;</i>.</li>
 <li><b>Delete a list</b> - right-click its name &gt; <span class="ui">Delete list ...</span>, or select it and press
-  <span class="ui">Remove selected</span>. You are asked first; it cannot be undone. Its squares on the graph go with it - the Beat band too when it was linked to that list (tick <span class="ui">Beat Trigger</span> again for a new one).</li>
+  <span class="ui">Remove selected</span>. You are asked first; it cannot be undone. Its square on the graph goes with it - the Beat square too when the Beat stepped that list (tick <span class="ui">Beat Trigger</span> again for a new one).</li>
 </ul>
 <p>Every change shows at once on the Sound2Light tab (the columns, the squares) and in the Library.</p>
 <p>With <span class="ui">Hide list name in Bpm list entries</span> ticked (Setup &amp; Patch, <a href="../patch/option.html">the
@@ -87,17 +87,16 @@ Option tab</a>; on at first) the copies are shown without the list's name in fro
 <b>(no list)</b> for the copies that are in no list now; unticked: one long list of "list - chase", as before.</p>
 <div class="pic"><img src="../img/lib_hidelist.png" alt="The Library's BPM List folder with and without Hide list name"></div>
 <p class="cap">The Library's BPM List folder: ticked on the left, unticked on the right.</p>
-<p>When the bands or the lists do not fit on the screen, a bar shows under the lists: it moves the bands row and the
-lists row sideways together.</p>
+<p>When the lists do not fit on the screen, a bar shows under them: it moves the lists row sideways.</p>
 
 <h2>The column of a list</h2>
 <div class="pic"><img src="../img/s2l_newlist.png" alt="The new list on the Sound2Light tab"></div>
-<p class="cap">"Rainbow Games" just made: its square, its band and its column.</p>
+<p class="cap">"Rainbow Games" just made: its square and its column.</p>
 <table class="keys wide">
-<tr><td class="n"><span class="n">1</span></td><td>The new square on the graph, in the colour of the list.</td></tr>
-<tr><td class="n"><span class="n">2</span></td><td>Its band, linked to the list (List: Rainbow Games).</td></tr>
-<tr><td class="n"><span class="n">3</span></td><td>The column of the list, with its name in its colour.</td></tr>
-<tr><td class="n"><span class="n">4</span></td><td><span class="ui">Fade</span> - see below. A new list starts without Fade.</td></tr>
+<tr><td class="n"><span class="n">1</span></td><td>The new square on the graph, in the colour of the list, already linked to it.</td></tr>
+<tr><td class="n"><span class="n">2</span></td><td>The column of the list, with its name in its colour; on the right of the name, <span class="ui">♪</span>: the list the Beat steps (see <a href="bands.html">Squares</a>).</td></tr>
+<tr><td class="n"><span class="n">3</span></td><td><span class="ui">Fade</span> - see below. A new list starts without Fade.</td></tr>
+<tr><td class="n"><span class="n">4</span></td><td><span class="ui">Normal / Kick</span> - see below. A new list starts on Normal.</td></tr>
 </table>
 
 <ul>
@@ -112,12 +111,30 @@ lists row sideways together.</p>
   A touch that comes sooner is left out, its leaving too (so with Fade unticked the light does not go dark
   for it). For example: the moves on the Beat with Min off, the colours on the voice with 0.4 s, the dimmer games on
   the high sounds with 0.1 s. Saved with the project, for every list.</li>
+<li id="kick"><span class="ui">Normal</span> / <span class="ui">Kick</span> - what a touch of the square does:
+  <ul>
+  <li><b>Normal</b> (as before): the chase starts, or takes one step; while the bar stays in the square the chase
+    runs with its own times; after its round, the next chase of the list. Leaving the square: Fade unticked = dark,
+    ticked = the chase pauses.</li>
+  <li><b>Kick</b>: every touch plays <b>one hit</b> of the chase from its start, and the hit plays to its end
+    even when the bar leaves the square (no pause, no dark). A hit starts at a step that jumps (fade 0) to new values
+    and goes on with the steps after it up to the next such step - a step that only holds the same values belongs to
+    the hit. <i>Lights ON-OFF Progressive</i> (flash 70 ms, fade out 540 ms, off 70 ms) = one hit;
+    <i>Lights 2by2 Progressive</i> = two hits, one group of lights each: the touches go A, B, A, B...
+    After the last hit of the chase, the next chase of the list.</li>
+  <li>The hit is fitted to the beat: its waits stay as programmed, only its fades get longer or shorter so the
+    hit ends when the next touch is due - the time between the last two touches, at most 2 s (the first touch:
+    the chase's own times). Example, ON-OFF Progressive: touches 500 ms apart = flash 70 ms, fade 360 ms, off
+    70 ms; 200 ms apart = fade 60 ms; touches closer than 140 ms = only the flash.</li>
+  <li>On Kick the list's chases are written in <b>yellow</b>, <span class="ui">Kick</span> too; Fade is grey (it
+    does not count: the chase's own fades are used). Min still works. Saved with the project.</li>
+  </ul></li>
 <li>The chases of the list, in their order. The one playing now is lit, with its step:
   <i>Rainbow Games - Curcubeu (Step 3/145)</i>.</li>
 </ul>
 <div class="pic"><img src="../img/s2l_min.png" alt="The Min of the lists"></div>
-<p class="cap">Min next to Fade: Dimmer Games steps at most once every 0.5 s, the others at every touch.</p>
-<p>To delete a whole list, right-click its name at the top of its column &gt; <span class="ui">Delete list ...</span> (it cannot be undone). Its squares on the graph are deleted with it, the Beat band too when it was linked to that list (<span class="ui">Beat Trigger</span> is unticked; tick it again for a new Beat band).
+<p class="cap">Dimmer Games: Min 0.5 s and Kick (its chases in yellow); the others Normal, at every touch; Move List is the list the Beat steps.</p>
+<p>To delete a whole list, right-click its name at the top of its column &gt; <span class="ui">Delete list ...</span> (it cannot be undone). Its square on the graph is deleted with it, the Beat square too when the Beat stepped that list (<span class="ui">Beat Trigger</span> is unticked; tick it again for a new one).
 To rename it or change its order, use <a href="#panel">the lists next to the Library</a>.</p>
 
 <div class="note"><p><b>Move List</b> is the one list that can go backwards: when Step Direction goes back (the bar
@@ -126,7 +143,7 @@ backwards; the others always step forward. A list renamed from <i>Move List</i> 
 forward.</p></div>
 
 </div>
-<!--FOOT--><div class="foot">&lt; <a href="../s2l/audio.html" title="Previous">The sound</a> &nbsp;|&nbsp; Up: <a href="../s2l/index.html">Sound2Light</a> &nbsp;|&nbsp; <a href="../s2l/bands.html" title="Next">Squares and bands</a> &gt;<br>LumiDMX Remake Help - last update 30 Nov 2026</div><!--/FOOT-->
+<!--FOOT--><div class="foot">&lt; <a href="../s2l/audio.html" title="Previous">The sound</a> &nbsp;|&nbsp; Up: <a href="../s2l/index.html">Sound2Light</a> &nbsp;|&nbsp; <a href="../s2l/bands.html" title="Next">Squares</a> &gt;<br>LumiDMX Remake Help - last update 30 Nov 2026</div><!--/FOOT-->
 <script data-goatcounter="https://lumidmx-remake.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

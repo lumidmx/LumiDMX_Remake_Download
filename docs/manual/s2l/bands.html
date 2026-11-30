@@ -4,14 +4,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-<title>Squares and bands</title>
-<meta name="keywords" content="square; band; bands; Add band; frequency; Hz; level; move square; resize square; Beat Trigger; Beat threshold; Dir. Trigger; Step Direction band; List (band)">
+<title>Squares</title>
+<meta name="keywords" content="square; band; bands; frequency; Hz; level; move square; resize square; yellow line; Beat Trigger; Beat threshold; Beat button; Dir. Trigger; Step Direction square">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<!--NAV--><div class="nav"><div class="pn"><a href="../s2l/lists.html" title="Previous: BPM lists">&lt; Previous</a> <a href="../s2l/test.html" title="Next: Testing">Next &gt;</a></div><div class="crumbs"><a href="../../index.html">LumiDMX Remake website</a> | <a href="../contents.html">Contents</a> | <a href="../welcome.html">LumiDMX Remake Help</a> &gt; <a href="../s2l/index.html">Sound2Light</a> &gt; <b>Squares and bands</b></div></div><!--/NAV-->
+<!--NAV--><div class="nav"><div class="pn"><a href="../s2l/lists.html" title="Previous: BPM lists">&lt; Previous</a> <a href="../s2l/test.html" title="Next: Testing">Next &gt;</a></div><div class="crumbs"><a href="../../index.html">LumiDMX Remake website</a> | <a href="../contents.html">Contents</a> | <a href="../welcome.html">LumiDMX Remake Help</a> &gt; <a href="../s2l/index.html">Sound2Light</a> &gt; <b>Squares</b></div></div><!--/NAV-->
 <div class="page">
-<h1>Squares and bands</h1>
+<h1>Squares</h1>
 <p class="for">For: <span class="badge full">Full</span><span class="badge player">Player</span></p>
 
 <p>A square on the graph says: <i>when the sound of these frequencies is this loud, step the list</i>. Its left and
@@ -29,20 +29,28 @@ touches the square when it reaches into it.</p>
 <li>Drag the body of a square to move it; drag its bottom-right corner to make it bigger or smaller.</li>
 <li>A left click never steps a list - it only moves and sizes. The right click tries the square (see
   <a href="test.html">Testing</a>).</li>
-<li><span class="ui">+ Add band</span> adds a new square, <i>Band 1</i>, <i>Band 2</i> ...; choose its list in the <span class="ui">List:</span> box of its
-  band. A square without a list does nothing (the status line says so when it is touched).</li>
-<li>The name of a band can be written over; ✖ deletes the band and its square (the list stays).</li>
-<li>Several squares can step the same list - for example one on the bass and one on the hi-hat.</li>
+<li>While the left button holds a square (also while you move it), a <b>yellow line</b> joins it to the column
+  of its list: from the square's bottom-left corner to the column's top-right one - or, when the column is on the
+  right of the square, from its bottom-right corner to the column's top-left one. Let go and the line goes.</li>
 </ul>
+<div class="pic"><img src="../img/s2l_link.png" alt="The yellow line from a square to its list"></div>
+<p class="cap">The left button held on the square of "Rainbow Games": the line shows its column.</p>
+
+<h2>One square for each list</h2>
+<p>Every list has its own square: it is made with the list (in its colour, already linked to it) and deleted with
+the list. There is no row of bands any more - nothing to link, nothing to name: move and size the square, and the
+list does the rest. The Beat and Dir. Trigger squares are the only other ones (below).</p>
+<p class="note">A project made before (30 Nov 2026) with a square of no list: that square goes when the project is
+opened (it could not be deleted any more).</p>
 
 <h2>Beat Trigger and Dir. Trigger</h2>
 <div class="pic"><img src="../img/s2l_special.png" alt="Beat Trigger and Dir. Trigger on"></div>
-<p class="cap">Both ticked: the Step Direction square on the left, the Beat square at the top right, their bands.</p>
+<p class="cap">Both ticked: the Step Direction square on the left, the Beat square at the top right; Move List is the list the Beat steps.</p>
 <table class="keys wide">
 <tr><td class="n"><span class="n">1</span></td><td><span class="ui">Dir. Trigger</span> and <span class="ui">Beat Trigger</span> ticked.</td></tr>
 <tr><td class="n"><span class="n">2</span></td><td>The Dir. Trigger square (green frame), with <b>&gt;</b> or <b>&lt;</b>: each time it is touched, the direction of Step Direction turns round - the same as the Step Direction of the main bar and of the remote.</td></tr>
 <tr><td class="n"><span class="n">3</span></td><td>The Beat square (red frame, ♪): it does not depend on where it is; it lights on every kick of the music.</td></tr>
-<tr><td class="n"><span class="n">4</span></td><td>Their bands: <i>Beat</i> - choose in <span class="ui">List:</span> the list it steps, one kick = one step; <i>Step Direction</i>.</td></tr>
+<tr><td class="n"><span class="n">4</span></td><td>The <span class="ui">♪</span> button on the header of every list: press it and that list is the one the Beat steps (one kick = one step) - <span class="ui">♪ Beat</span>, white on red. <span class="ui">Beat Trigger</span> is ticked by itself. Pressed on another list, the Beat goes there; pressed again on the same list, the Beat stops (Beat Trigger unticked) and the list stays chosen - <span class="ui">♪ Beat</span> on grey - for the next time Beat Trigger is ticked.</td></tr>
 <tr><td class="n"><span class="n">5</span></td><td>With the Beat Trigger on, <span class="ui">Auto</span> BPM follows the kicks it finds.</td></tr>
 </table>
 

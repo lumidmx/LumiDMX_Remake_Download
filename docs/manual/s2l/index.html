@@ -16,27 +16,28 @@
 
 <p>With Sound2Light the music plays the lights. The program listens to the sound - a microphone or line input, or
 the music that plays on the computer itself - and shows it as 12 bars, from the deep bass on the left to the high
-sounds on the right. On top of the bars you put <b>squares</b> (bands). Each square is linked to a <b>BPM list</b>:
-a list of chases. Every time a bar reaches into a square, the list takes one step - the next step of its chase, and
-after the last step of a chase, the next chase of the list. So the lights change with the bass, with the voice, with
+sounds on the right. On top of the bars sit <b>squares</b>: every <b>BPM list</b> (a list of chases) has its own
+square, in its colour. When a bar reaches into a square, its list plays - with <span class="ui">Normal</span>, the
+next step of its chase, which then runs while the bar stays there, and after its last step the next chase of the
+list; with <span class="ui">Kick</span>, one hit of the chase, fitted to the beat. So the lights change with the bass, with the voice, with
 the hi-hat, as you decide.</p>
 
 <p>Open it with the <span class="ui">Sound2Light</span> tab at the top of the main window.</p>
 
 <div class="pic"><img src="../img/s2l_overview.png" alt="The Sound2Light tab while music plays"></div>
 <p class="cap">A copy of Andrei_edit while music plays: four lists, their squares on the bars, the current step of each list
-lit in its colour.</p>
+lit in its colour; Dimmer Games on Kick, the Beat on Move List.</p>
 <table class="keys wide">
 <tr><td class="n"><span class="n">1</span></td><td><span class="ui">Input</span> - where the sound comes from, and <span class="ui">Start</span> / <span class="ui">Stop</span> / <span class="ui">Refresh</span>. See <a href="audio.html">The sound</a>.</td></tr>
 <tr><td class="n"><span class="n">2</span></td><td><span class="ui">EQ</span> - 12 sliders that make some sounds stronger or weaker before anything else uses them.</td></tr>
-<tr><td class="n"><span class="n">3</span></td><td><span class="ui">Dir. Trigger</span> and <span class="ui">Beat Trigger</span> with the <span class="ui">Beat threshold</span>: two special squares. See <a href="bands.html">Squares and bands</a>.</td></tr>
+<tr><td class="n"><span class="n">3</span></td><td><span class="ui">Dir. Trigger</span> and <span class="ui">Beat Trigger</span> with the <span class="ui">Beat threshold</span>: two special squares. See <a href="bands.html">Squares</a>.</td></tr>
 <tr><td class="n"><span class="n">4</span></td><td><span class="ui">Preset</span> - EQ settings saved under a name (<span class="ui">Save as...</span>, <span class="ui">Delete</span>, <span class="ui">Reset</span>).</td></tr>
 <tr><td class="n"><span class="n">5</span></td><td><span class="ui">Master Volume</span> (the computer's volume) and <span class="ui">Level</span> - how loud the sound is now.</td></tr>
 <tr><td class="n"><span class="n">6</span></td><td><span class="ui">Input Level</span> - the level of the chosen input (a microphone, a line input).</td></tr>
 <tr><td class="n"><span class="n">7</span></td><td><span class="ui">BPM</span> - the tempo: <span class="ui">Manual</span>, <span class="ui">Tap</span> or <span class="ui">Auto</span>. It is shown for you; the lists step on the squares, not on this number.</td></tr>
 <tr><td class="n"><span class="n">8</span></td><td>The graph: the 12 bars of the sound and the squares. A square that a bar reaches into is filled in.</td></tr>
-<tr><td class="n"><span class="n">9</span></td><td>The bands: one for each square - its name, the list it steps, ✖ to delete it; <span class="ui">+ Add band</span> adds a square.</td></tr>
-<tr><td class="n"><span class="n">10</span></td><td>The BPM lists: one column for each list, with <span class="ui">Next Step</span>, <span class="ui">Pause</span>, <span class="ui">Fade</span> and its chases. The chase playing now is lit, with its step: <i>(Step 3/30)</i>. With <span class="ui">Hide list name in Bpm list entries</span> ticked (on at first) only the chase's name is shown; see <a href="lists.html">BPM lists</a>.</td></tr>
+<tr><td class="n"><span class="n">9</span></td><td>The <span class="ui">♪</span> button of a list's header: the list the Beat steps (<span class="ui">♪ Beat</span>, white on red). See <a href="bands.html">Squares</a>.</td></tr>
+<tr><td class="n"><span class="n">10</span></td><td>The BPM lists: one column for each list, with <span class="ui">Next Step</span>, <span class="ui">Pause</span>, <span class="ui">Fade</span>, <span class="ui">Min</span>, <span class="ui">Normal / Kick</span> and its chases (yellow on Kick). The chase playing now is lit, with its step: <i>(Step 3/30)</i>. With <span class="ui">Hide list name in Bpm list entries</span> ticked (on at first) only the chase's name is shown; see <a href="lists.html">BPM lists</a>.</td></tr>
 <tr><td class="n"><span class="n">11</span></td><td><span class="ui">Rec ON</span> / <span class="ui">Rec OFF</span> - the same as Start / Stop: green while the program listens.</td></tr>
 <tr><td class="n"><span class="n">12</span></td><td>The status line: what the lists just did ("Move List": stepped "Move List - Slow Move" to cue 6). A long line moves sideways so all of it is read.</td></tr>
 <tr><td class="n"><span class="n">13</span></td><td><span class="ui">Auto level: ON / OFF</span> and <span class="ui">Quiet: Slow Move ON / OFF</span> with its arrow. See <a href="audio.html#autolevel">The sound</a>.</td></tr>
@@ -47,8 +48,8 @@ lit in its colour.</p>
 <table class="wide">
 <tr><th>Page</th><th>What it explains</th></tr>
 <tr><td><a href="audio.html">The sound</a></td><td>Choosing the input, starting and stopping, the volumes, the EQ and its presets, the BPM.</td></tr>
-<tr><td><a href="lists.html">BPM lists</a></td><td>Making a list from chases of the Library, adding to it, the list's column, Pause and Fade, deleting.</td></tr>
-<tr><td><a href="bands.html">Squares and bands</a></td><td>Placing and sizing the squares, linking them to lists, Beat Trigger, Dir. Trigger.</td></tr>
+<tr><td><a href="lists.html">BPM lists</a></td><td>Making a list from chases of the Library, adding to it, the list's column: Pause, Fade, Min, Normal / Kick; deleting.</td></tr>
+<tr><td><a href="bands.html">Squares</a></td><td>Placing and sizing the squares, the yellow line to their list, Beat Trigger and its list, Dir. Trigger.</td></tr>
 <tr><td><a href="test.html">Testing</a></td><td>Trying a list without music (right click) and with music; what to watch.</td></tr>
 <tr><td><a href="example.html">Example: a new list from start to end</a></td><td>A list made, placed and tested on Andrei_edit, step by step.</td></tr>
 <tr><td><a href="saved.html">What is saved</a></td><td>Where the lists, squares and EQ are kept; the Player; Step Direction and the remote.</td></tr>
