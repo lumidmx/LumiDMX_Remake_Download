@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>BPM lists</title>
-<meta name="keywords" content="BPM list; Bpm list; Add to Bpm list; Move List; Dimmer Games; Color Games; Gobo Games; Stea Magica; Next Step; Pause (Sound2Light); Fade (Sound2Light); BPM List folder; Bpm Lists (Library); delete list">
+<meta name="keywords" content="BPM list; Bpm list; Add to Bpm list; Move List; Dimmer Games; Color Games; Gobo Games; Stea Magica; Next Step; Pause (Sound2Light); Fade (Sound2Light); Min (Sound2Light); BPM List folder; Bpm Lists (Library); BPM lists (Library panel); New list; Rename list; delete list; order of a list">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -36,6 +36,37 @@ one again.</p>
 <b>BPM List</b> folder, see <span class="ui">Bpm Lists</span> in the Library): your own chases and buttons are never changed. A new
 list also gets its own square on the graph, already linked to it, and its own colour.</p>
 <p>You can also drag chases from the Library onto the lists row at the bottom of the Sound2Light tab.</p>
+
+<h2 id="panel">The lists next to the Library</h2>
+<p>Open the <span class="ui">Library</span> while the <span class="ui">Sound2Light</span> tab shows: the Library opens wider, with
+<b>BPM lists (Sound2Light)</b> on its right - every list with its chases, in their order. (Opened from any other tab,
+the Library is as before.)</p>
+<div class="pic"><img src="../img/s2l_libpanel.png" alt="The Library with the BPM lists on its right"></div>
+<p class="cap">The Library opened from the Sound2Light tab: the chases on the left, the lists on the right.</p>
+<ul>
+<li><b>Into a list</b> - drag chases from the left onto a list (its name or one of its chases). Several at once: select
+  them with Ctrl + click and drag them together. The row the chase would go onto is shown selected while you drag.
+  The list gets copies, as with <span class="ui">Add to Bpm list...</span>; a chase of the <b>BPM List</b> folder keeps
+  its own name (<i>Color Games - Slow Move</i>, not <i>Color Games - Move List - Slow Move</i>), and one already in that
+  list is not added again.</li>
+<li><b>A new list</b> - drag the chases onto the empty place under the lists ("or here = a new list"): the
+  window asks the name of the new list. Or press <span class="ui">+ New list...</span> for an empty list, then drag
+  chases onto it. A new list gets its square on the graph and its column, as always.</li>
+<li><b>The order</b> - drag a chase of a list onto another chase of the same list: it goes before it. Onto the
+  list's name: it goes to the end. The order is the order of the steps.</li>
+<li><b>Into another list</b> - drag a chase of a list onto another list (its name = at the end, one of its
+  chases = before it): it moves there; its copy takes the name of the new list.</li>
+<li><b>Out of a list</b> - select the chase and press <span class="ui">Remove selected</span> or Delete, or
+  right-click it &gt; <span class="ui">Remove from ...</span>. The copy stays in the Library's <b>BPM List</b>
+  folder.</li>
+<li><b>Rename a list</b> - double-click its name, or select it and press F2, or right-click it &gt;
+  <span class="ui">Rename list...</span>. Its square, its band (when it has the list's name), Fade, Min and the
+  copies (<i>new name - chase</i>) follow. Two lists cannot have the same name (capitals do not count), and a
+  name cannot have any of <i>' * / : &lt; &gt; ? \ | " &amp;</i>.</li>
+<li><b>Delete a list</b> - right-click its name &gt; <span class="ui">Delete list ...</span>, or select it and press
+  <span class="ui">Remove selected</span>. You are asked first; it cannot be undone. Its band stays, linked to no list.</li>
+</ul>
+<p>Every change shows at once on the Sound2Light tab (the columns, the squares) and in the Library.</p>
 <p>With <span class="ui">Hide list name in Bpm list entries</span> ticked (Setup &amp; Patch, <a href="../patch/option.html">the
 Option tab</a>; on at first) the copies are shown without the list's name in front: <i>Slow Move</i> under
 <b>Move List</b>, not <i>Move List - Slow Move</i>. The columns are only as wide as their longest line.</p>
@@ -65,17 +96,26 @@ lists row sideways together.</p>
 <li><span class="ui">Fade</span> - not ticked: every step jumps at once, and when the bar leaves the square the channels of the chase
   go dark. Ticked: every step fades with the chase's own fade time, and when the bar leaves the square the light
   stays as it is (the chase pauses).</li>
+<li><span class="ui">Min</span> (next to Fade) - the shortest time between two steps of the list:
+  <i>off</i> (every touch is a step, as before), 0.1 s, 0.2 s, 0.3 s, 0.4 s, 0.5 s, 0.75 s, 1 s, 1.5 s, 2 s, 3 s.
+  A touch that comes sooner is left out, its leaving too (so with Fade unticked the light does not go dark
+  for it). For example: the moves on the Beat with Min off, the colours on the voice with 0.4 s, the dimmer games on
+  the high sounds with 0.1 s. Saved with the project, for every list.</li>
 <li>The chases of the list, in their order. The one playing now is lit, with its step:
   <i>Rainbow Games - Curcubeu (Step 3/145)</i>.</li>
 </ul>
-<p>To delete a whole list, right-click its name at the top of its column &gt; <span class="ui">Delete list ...</span> (it cannot be undone).</p>
+<div class="pic"><img src="../img/s2l_min.png" alt="The Min of the lists"></div>
+<p class="cap">Min next to Fade: Dimmer Games steps at most once every 0.5 s, the others at every touch.</p>
+<p>To delete a whole list, right-click its name at the top of its column &gt; <span class="ui">Delete list ...</span> (it cannot be undone).
+To rename it or change its order, use <a href="#panel">the lists next to the Library</a>.</p>
 
 <div class="note"><p><b>Move List</b> is the one list that can go backwards: when Step Direction goes back (the bar
 of the main window, the remote, or the Dir. Trigger square), the list named exactly <i>Move List</i> steps
-backwards; the others always step forward.</p></div>
+backwards; the others always step forward. A list renamed from <i>Move List</i> to another name steps only
+forward.</p></div>
 
 </div>
-<!--FOOT--><div class="foot">&lt; <a href="../s2l/audio.html" title="Previous">The sound</a> &nbsp;|&nbsp; Up: <a href="../s2l/index.html">Sound2Light</a> &nbsp;|&nbsp; <a href="../s2l/bands.html" title="Next">Squares and bands</a> &gt;<br>LumiDMX Remake Help - last update 29 Nov 2026</div><!--/FOOT-->
+<!--FOOT--><div class="foot">&lt; <a href="../s2l/audio.html" title="Previous">The sound</a> &nbsp;|&nbsp; Up: <a href="../s2l/index.html">Sound2Light</a> &nbsp;|&nbsp; <a href="../s2l/bands.html" title="Next">Squares and bands</a> &gt;<br>LumiDMX Remake Help - last update 30 Nov 2026</div><!--/FOOT-->
 <script data-goatcounter="https://lumidmx-remake.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
