@@ -1,5 +1,7 @@
 # RemakeDmx - Download
 
+**RemakeDmx** is DMX lighting control software for Windows - for clubs, DJs and events: a live panel, Sound2Light (the lights on the beat of the music), 3D previsualisation and a Fixture Editor. It opens LumiDMX X1 projects as they are.
+
 Website: https://lumidmx.github.io/LumiDMX_Remake_Download/
 
 Current version: **v12_4_2** (updated 30 Nov 2026)
