@@ -37,6 +37,22 @@ mark STEP and its step, 2 of 18. The other buttons are stopped.</p>
   <span class="ui">On Stop</span> command when it stops.</li>
 </ul>
 
+<h2 id="together">Buttons together</h2>
+<p>Several buttons can run at the same time. How they share the lights:</p>
+<ul>
+<li><b>A button changes only its own channels:</b> those that have a value other than 0 in at least one of its
+  steps. A channel that is 0 in all its steps it leaves alone. So a movement (pan, tilt), a colour (the colour
+  wheel) and a gobo (the gobo wheel) run together, each on its own channels.</li>
+<li><b>Two buttons on the same channel:</b> the channel's setting in the <a href="mixer.html">General Mixer</a>
+  decides - <b>LTP</b> (as at first): the button started last wins; <b>HTP</b>: the higher value wins;
+  <b>MIXED</b>: their average.</li>
+<li><b>When the button that held an LTP channel stops,</b> the channel goes back to a button still running on it,
+  from that button's next step. With none, it stays where it was - or goes to 0 when the button has
+  <span class="ui">Reset Channels on stop</span> (<a href="props.html">Object Propertys</a>).</li>
+<li><b>One movement, one colour, one gobo at a time</b> is made with the Group Index or with a macro (above): a new
+  button of the group stops the one before.</li>
+</ul>
+
 <h2>The marks on a button</h2>
 <table class="wide">
 <tr><th>Mark</th><th>What it means</th></tr>
@@ -81,7 +97,7 @@ slider or by the command <code>setSeqSpeed</code> are the same setting of the bu
 Control can be ticked in the right-click menu or in <a href="props.html">Object Propertys</a>; it is kept with the
 project when it is saved.</p>
 </div>
-<!--FOOT--><div class="foot">&lt; <a href="../live/index.html" title="Previous">Mixer &amp; Live</a> &nbsp;|&nbsp; Up: <a href="../live/index.html">Mixer &amp; Live</a> &nbsp;|&nbsp; <a href="../live/props.html" title="Next">Object Propertys</a> &gt;<br>LumiDMX Remake Help - last update 30 Nov 2026</div><!--/FOOT-->
+<!--FOOT--><div class="foot">&lt; <a href="../live/index.html" title="Previous">Mixer &amp; Live</a> &nbsp;|&nbsp; Up: <a href="../live/index.html">Mixer &amp; Live</a> &nbsp;|&nbsp; <a href="../live/props.html" title="Next">Object Propertys</a> &gt;<br>LumiDMX Remake Help - last update 5 Dec 2026</div><!--/FOOT-->
 <script data-goatcounter="https://lumidmx-remake.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
